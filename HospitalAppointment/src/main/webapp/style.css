@@ -1,0 +1,269 @@
+
+		body {
+			font-family: 'Poppins', sans-serif;
+			margin: 0;
+			padding: 0;
+			background-color: #f2f2f2;
+		}
+
+		.container {
+			max-width: 1200px;
+			margin: auto;
+			padding: 0 20px;
+		}
+
+		nav {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			background-color: #007BFF;
+			padding: 15px 20px;
+			color: white;
+		}
+
+		nav .logo {
+			display: flex;
+			align-items: center;
+		}
+
+		.imglogo {
+			height: 50px;
+			margin-right: 10px;
+		}
+
+		nav ul {
+			list-style: none;
+			display: flex;
+			gap: 15px;
+		}
+
+		nav ul li {
+			display: inline;
+		}
+
+		nav ul li a {
+			color: white;
+			text-decoration: none;
+			font-size: 1rem;
+		}
+
+		.login {
+			color: white;
+			background: transparent;
+			border: none;
+			outline: none;
+			font-size: 1.25rem;
+			cursor: pointer;
+		}
+
+		.main {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			padding: 50px 0;
+		}
+
+		.main img {
+			height: 300px;
+		}
+
+		.head h1 {
+			text-align: center;
+			font-size: 2.5rem;
+			margin-bottom: 30px;
+		}
+
+		/* Doctor Section */
+		.teams {
+			display: flex;
+			justify-content: center;
+			gap: 30px;
+			flex-wrap: wrap;
+			margin-bottom: 50px;
+		}
+
+		.doctor-card {
+			width: 250px;
+			background-color: #ffffff;
+			border-radius: 10px;
+			overflow: hidden;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+			text-align: center;
+			padding: 15px;
+		}
+
+		.img-box {
+			width: 100%;
+			height: 250px;
+			overflow: hidden;
+			border-radius: 8px;
+		}
+
+		.img-box img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			border-radius: 8px;
+		}
+
+		.doc-info {
+			margin-top: 15px;
+		}
+
+		.doc-info p {
+			margin: 5px 0;
+			font-size: 0.95rem;
+			color: #333;
+		}
+
+		.doc-info strong {
+			font-size: 1.1rem;
+			color: #000;
+		}
+
+		/* Speciality Cards */
+		.speciality {
+			display: flex;
+			justify-content: center;
+			flex-wrap: wrap;
+			gap: 30px;
+			margin-bottom: 50px;
+		}
+
+		.spCard {
+			width: 300px;
+			background-color: #fff;
+			padding: 15px;
+			box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+			border-radius: 10px;
+			text-align: center;
+		}
+
+		.spCard img {
+			width: 100%;
+			height: 200px;
+			object-fit: cover;
+			border-radius: 8px;
+		}
+
+		/* Patient Reviews */
+		.reviews {
+			display: flex;
+			justify-content: center;
+			flex-wrap: wrap;
+			gap: 30px;
+			margin-bottom: 50px;
+		}
+
+		.patientReview img {
+			width: 200px;
+			height: 150px;
+			object-fit: cover;
+			border-radius: 10px;
+			margin: 10px;
+		}
+
+		/* Footer */
+		.footer {
+			display: flex;
+			justify-content: space-around;
+			flex-wrap: wrap;
+			background-color: #222;
+			color: white;
+			padding: 40px 20px;
+			margin-top: 50px;
+		}
+
+		.footer .text {
+			width: 200px;
+			margin: 10px 0;
+		}
+
+		.footer .text h3 {
+			margin-bottom: 10px;
+		}
+
+		.footer .text p {
+			margin: 5px 0;
+			font-size: 0.9rem;
+		}
+		.blog-section {
+    padding: 5rem 1rem;
+    background-color: white;
+    font-family: Arial, sans-serif;
+  }
+  
+  .blog-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+  
+  .section-header h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #1a202c;
+    margin-bottom: 1rem;
+  }
+  
+  .section-header p {
+    font-size: 1.25rem;
+    color: #718096;
+  }
+  
+  .blog-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  @media (min-width: 768px) {
+    .blog-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .blog-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  .blog-card {
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .blog-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .blog-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .blog-content {
+    padding: 1.5rem;
+  }
+  
+  .blog-content h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1a202c;
+    margin-bottom: 0.5rem;
+  }
+  
+  .blog-content p {
+    color: #4a5568;
+    margin-bottom: 1rem;
+  }
+	

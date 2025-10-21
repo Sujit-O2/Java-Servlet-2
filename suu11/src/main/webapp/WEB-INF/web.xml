@@ -1,0 +1,27 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+  	<servlet-name>jaha</servlet-name>
+  	<display-name>jaha</display-name>
+  	<description></description>
+  	<servlet-class>ss.jaha</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>hii</servlet-name>
+  	<display-name>hii</display-name>
+  	<description></description>
+  	<servlet-class>ss.hii</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>jaha</servlet-name>
+  	<url-pattern>/jaha</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>hii</servlet-name>
+  	<url-pattern>/hii</url-pattern>
+  </servlet-mapping>
+</web-app>

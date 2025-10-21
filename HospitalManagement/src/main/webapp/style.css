@@ -1,0 +1,267 @@
+ /* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #007BFF;
+    padding: 15px 20px;
+    color: white;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+}
+
+nav .logo img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#bar {
+    display: none;
+}
+
+/* Main Section */
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+    background: #e0f7fa;
+}
+
+.mainText h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.mainText h3 {
+    margin-bottom: 20px;
+    color: #007BFF;
+}
+
+.mainText button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.main img {
+    width: 400px;
+    height: auto;
+}
+
+/* Doctor Section */
+#doctor {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+.head {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.head h1 {
+    font-size: 28px;
+    color: #007BFF;
+}
+
+.teams {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    }
+
+.card {
+    width: 240px;
+    background-color: #fefefe;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+    text-align: center;
+    padding-bottom: 20px;
+    cursor: pointer;
+    
+}
+
+.img-box {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card p {
+    margin: 10px;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+/* Speciality Section */
+#speciality {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+}
+
+.speciality {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.spCard {
+    width: 250px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 10px;
+}
+
+.spCard img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.spCard p {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+/* Patient Reviews */
+#patient {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+.reviews {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.patientReview {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.patientReview img {
+    width: 160px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 20px;
+    background-color: #007BFF;
+    color: white;
+}
+
+.footer .text h3 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.footer .text p {
+    font-size: 0.9rem;
+    margin: 5px 0;
+}
+
+/* Detail Popup */
+.detail {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.detail .content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+.detail img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.detail .contentText h1 {
+    font-size: 1.5rem;
+    color: #007BFF;
+}
+
+.detail .contentText p {
+    margin-top: 10px;
+    color: #444;
+}
+
+#closeBtn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 1.5rem;
+    color: white;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
